@@ -125,6 +125,6 @@ We provide full transparency on our security posture for Due Diligence processes
 * **[Data Handling](DATA_PRIVACY.md):** GDPR compliance and Zero-Retention image policy.
 * **[Public Assurance](./ASSURANCE.md):** High-level evidence of our Secure SDLC and cryptographic controls.
 
-NDA Data Room Pack: For deep-dive procurement, SOC2/ISO27001 mapping requests, Penetration Test Summaries, or full C2PA Cryptographic Profiles, please request our NDA Data Room Pack at: contact@lumatrace.es
+NDA Data Room Pack: For deep-dive procurement, SOC2/ISO27001 mapping requests, Penetration Test Summaries, or full C2PA Cryptographic Profiles, please request our NDA Data Room Pack at: contact@lumatrace.es or cyrahrr@gmail.com
 
 © 2026 LumaTrace Project.
